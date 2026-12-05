@@ -1,0 +1,94 @@
+' ******************************************************************************
+' swxJRNL.swj - journal recorded on 02/04/25 by USER
+' *****************************************************************************
+Dim swApp As Object
+
+Dim Part As Object
+Dim boolstatus As Boolean
+Dim longstatus As Long, longwarnings As Long
+
+Sub main()
+
+Set swApp = Application.SldWorks
+
+swApp.ActivateDoc2 "Bazoo_LinkTwo", False, longstatus
+Set Part = swApp.ActiveDoc
+Set Part = swApp.ActiveDoc
+Dim myModelView As Object
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 0
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+' MSGBOX
+' Triangles: 3644
+' File Size: 182284 (Bytes)
+' File Format: Binary
+' Save D:\UNIVERSITY\BACHELOR\TERM 7\ROBOTICS\PROJECT\SOLIDWORKS\BAZOO_LINKTWO.STL?
+
+
+' Save As
+longstatus = Part.SaveAs3("D:\University\Bachelor\term 7\Robotics\project\solidworks\Bazoo_LinkTwo.STL", 0, 2)
+
+' Save As
+longstatus = Part.SaveAs3("D:\University\Bachelor\term 7\Robotics\project\solidworks\Bazoo_LinkTwo.STEP", 0, 2)
+
+' Close Document
+swPart = Nothing
+Set Part = Nothing
+swApp.CloseDoc "Bazoo_LinkTwo"
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Open
+Set Part = swApp.OpenDoc6("D:\University\Bachelor\term 7\Robotics\project\solidworks\saed_LinkOne.SLDPRT", 1, 0, "", longstatus, longwarnings)
+swApp.ActivateDoc2 "saed_LinkOne", False, longstatus
+Set Part = swApp.ActiveDoc
+Set Part = swApp.ActiveDoc
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 0
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+
+' Save As
+longstatus = Part.SaveAs3("D:\University\Bachelor\term 7\Robotics\project\solidworks\saed_LinkOne.STEP", 0, 2)
+
+' Close Document
+swPart = Nothing
+Set Part = Nothing
+swApp.CloseDoc "saed_LinkOne"
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+
+' Redraw
+Part.GraphicsRedraw2
+swApp.ExitApp
+End Sub
